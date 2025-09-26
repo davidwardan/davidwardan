@@ -1,4 +1,4 @@
-## Hi there 👋
+## Hi there 🙂
 
 **Machine learning engineer & PhD candidate at Polytechnique Montréal.**
 Formerly designed structures—now designing global probabilistic neural networks that analyze time series, with a focus on online learning, continual adaptation, and robust inference in non-stationary environments.
