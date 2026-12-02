@@ -1,23 +1,21 @@
-## Hi there 🙂
+## Marhaba! 👋
 
-**Machine learning engineer & PhD candidate at Polytechnique Montréal.**
-Formerly designed structures—now designing global probabilistic neural networks that analyze time series, with a focus on online learning, continual adaptation, and robust inference in non-stationary environments.
+**Machine Learning Engineer · PhD Researcher · Curious by default**
 
----
+I used to design structures. Now I design models that learn from them.
 
-### What I’m doing
+I'm a PhD researcher at Polytechnique Montréal and a member of BayesWorks, working at the intersection of probabilistic deep learning, time-series modeling, and state-space methods to build adaptive and interpretable models.
 
-- Researching **global probabilistic neural networks** for time series forecasting  
-- Working on **online continual learning** in real-world monitoring systems  
-- Building AI-powered tools at [Auxiliary-AI](https://github.com/auxiliary-ai)  
+### What I'm working on
 
----
+- **Probabilistic machine learning** — uncertainty quantification and reliable inference.
+- **Global modeling** — learning shared representations across time series.
+- **Online continual learning** — developing adaptive models for non-stationary environments.
+- **Hybrid modeling** — integrating neural networks and time-series foundation models with state-space models for improved interpretability.
+- **AI-powered tools** — building and experimenting at [Auxiliary-AI](https://github.com/auxiliary-ai).
 
-### Find me here
+Structural health monitoring is where much of my research meets the real world.
 
-- Email: [wardandavid@gmail.com](mailto:wardandavid@gmail.com)  
-- LinkedIn: [linkedin.com/in/david-wardan](https://linkedin.com/in/david-wardan)  
-- Twitter: [@davidwardan](https://twitter.com/davidwardan)  
-- Website: [davidwardan.github.io](https://davidwardan.github.io)
+### Let's connect
 
----
+[Website](https://davidwardan.github.io) · [LinkedIn](https://linkedin.com/in/david-wardan) · [X](https://twitter.com/davidwardan) · [Email](mailto:wardandavid@gmail.com)
