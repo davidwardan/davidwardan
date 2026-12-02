@@ -1,6 +1,6 @@
 ## Marhaba! 👋
 
-**Machine Learning Engineer · PhD Researcher · Curious by default**
+**Machine Learning Engineer · PhD Researcher**
 
 I used to design structures. Now I design models that learn from them.
 
